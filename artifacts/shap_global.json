@@ -1,0 +1,97 @@
+{
+  "sample_size": 2000,
+  "importance": [
+    {
+      "feature": "term_fraud_rate_delayed",
+      "mean_abs_shap": 0.23024348429994354
+    },
+    {
+      "feature": "amount_to_cust_avg_30d",
+      "mean_abs_shap": 0.18429611163021303
+    },
+    {
+      "feature": "amount_zscore_30d",
+      "mean_abs_shap": 0.1713899301376438
+    },
+    {
+      "feature": "term_tx_count_delayed",
+      "mean_abs_shap": 0.15516842221173974
+    },
+    {
+      "feature": "cust_avg_amount_30d",
+      "mean_abs_shap": 0.1297002685464667
+    },
+    {
+      "feature": "cust_avg_amount_7d",
+      "mean_abs_shap": 0.11973068560889068
+    },
+    {
+      "feature": "amount_to_cust_avg_7d",
+      "mean_abs_shap": 0.11671136710637316
+    },
+    {
+      "feature": "cust_tx_count_7d",
+      "mean_abs_shap": 0.1007641005895082
+    },
+    {
+      "feature": "cust_fraud_count_delayed",
+      "mean_abs_shap": 0.08326517783685007
+    },
+    {
+      "feature": "term_tx_count_7d",
+      "mean_abs_shap": 0.07768904408669558
+    },
+    {
+      "feature": "term_avg_amount_7d",
+      "mean_abs_shap": 0.07203263858512148
+    },
+    {
+      "feature": "term_fraud_count_delayed",
+      "mean_abs_shap": 0.057224423002220574
+    },
+    {
+      "feature": "hour",
+      "mean_abs_shap": 0.0460026003263593
+    },
+    {
+      "feature": "seconds_since_cust_prev_tx",
+      "mean_abs_shap": 0.044640415197198635
+    },
+    {
+      "feature": "amount",
+      "mean_abs_shap": 0.041415199565890494
+    },
+    {
+      "feature": "amount_to_term_avg_7d",
+      "mean_abs_shap": 0.027626017709316563
+    },
+    {
+      "feature": "day_of_week",
+      "mean_abs_shap": 0.02145983955025775
+    },
+    {
+      "feature": "term_tx_count_24h",
+      "mean_abs_shap": 0.019288484366335415
+    },
+    {
+      "feature": "cust_tx_count_24h",
+      "mean_abs_shap": 0.016267314561826354
+    },
+    {
+      "feature": "is_weekend",
+      "mean_abs_shap": 0.012131836050184669
+    },
+    {
+      "feature": "amount_log",
+      "mean_abs_shap": 0.009198142617387627
+    },
+    {
+      "feature": "cust_tx_count_1h",
+      "mean_abs_shap": 0.00252919941980915
+    },
+    {
+      "feature": "is_night",
+      "mean_abs_shap": 0.0008181148524275395
+    }
+  ]
+}

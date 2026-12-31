@@ -1,0 +1,133 @@
+{
+  "author": "Abhishek Kumar",
+  "split": {
+    "train_days": "0-59",
+    "validation_days": "60-74",
+    "test_days": "75-89",
+    "n_train": 292275,
+    "n_val": 73325,
+    "n_test": 72858,
+    "fraud_rate_train": 0.013993670344709606,
+    "fraud_rate_val": 0.018002045687009888,
+    "fraud_rate_test": 0.017156660902028605
+  },
+  "cost_matrix": {
+    "missed_fraud": "transaction amount",
+    "analyst_review_cost": 5.0,
+    "threshold_selected_on": "validation expected savings"
+  },
+  "comparison_test": [
+    {
+      "pr_auc": 0.3895002818050403,
+      "roc_auc": 0.8610728857110937,
+      "prevalence": 0.017156660902028605,
+      "n": 72858,
+      "n_fraud": 1250,
+      "recall_at_fpr": 0.3992,
+      "fpr_cap": 0.01,
+      "threshold": 0.2,
+      "precision_at_50": 1.0,
+      "precision_at_100": 1.0,
+      "precision_at_500": 0.762,
+      "name": "rules",
+      "operating_threshold": 0.2,
+      "confusion": {
+        "tn": 67965,
+        "fp": 3643,
+        "fn": 302,
+        "tp": 948
+      },
+      "cost": {
+        "threshold": 0.2,
+        "n_alerts": 4591,
+        "caught_fraud_amount": 152312.65000000002,
+        "missed_fraud_amount": 20847.589999999997,
+        "review_spend": 22955.0,
+        "fraud_loss_without_model": 173160.24,
+        "expected_savings": 129357.65000000002,
+        "precision": 0.20649096057503813,
+        "recall": 0.7584
+      }
+    },
+    {
+      "pr_auc": 0.36278058278793385,
+      "roc_auc": 0.8932036643950396,
+      "prevalence": 0.017156660902028605,
+      "n": 72858,
+      "n_fraud": 1250,
+      "recall_at_fpr": 0.4816,
+      "fpr_cap": 0.01,
+      "threshold": 0.46081871345029213,
+      "precision_at_50": 0.42,
+      "precision_at_100": 0.4,
+      "precision_at_500": 0.478,
+      "name": "logistic_regression",
+      "operating_threshold": 0.075,
+      "confusion": {
+        "tn": 69775,
+        "fp": 1833,
+        "fn": 305,
+        "tp": 945
+      },
+      "cost": {
+        "threshold": 0.075,
+        "n_alerts": 2778,
+        "caught_fraud_amount": 156255.61,
+        "missed_fraud_amount": 16904.629999999997,
+        "review_spend": 13890.0,
+        "fraud_loss_without_model": 173160.24,
+        "expected_savings": 142365.61,
+        "precision": 0.34017278617710583,
+        "recall": 0.756
+      }
+    },
+    {
+      "pr_auc": 0.5840468193234851,
+      "roc_auc": 0.9005452966149032,
+      "prevalence": 0.017156660902028605,
+      "n": 72858,
+      "n_fraud": 1250,
+      "recall_at_fpr": 0.7152,
+      "fpr_cap": 0.01,
+      "threshold": 0.3090909090909091,
+      "precision_at_50": 1.0,
+      "precision_at_100": 1.0,
+      "precision_at_500": 0.784,
+      "name": "lightgbm_calibrated",
+      "operating_threshold": 0.13898305084745763,
+      "confusion": {
+        "tn": 70546,
+        "fp": 1062,
+        "fn": 304,
+        "tp": 946
+      },
+      "cost": {
+        "threshold": 0.13898305084745763,
+        "n_alerts": 2008,
+        "caught_fraud_amount": 155878.51,
+        "missed_fraud_amount": 17281.73,
+        "review_spend": 10040.0,
+        "fraud_loss_without_model": 173160.24,
+        "expected_savings": 145838.51,
+        "precision": 0.4711155378486056,
+        "recall": 0.7568
+      }
+    }
+  ],
+  "champion": "lightgbm_calibrated",
+  "champion_threshold": 0.13898305084745763,
+  "n_alerts_test": 2008,
+  "alert_precision_test": 0.4711155378486056,
+  "fraud_caught_test": 946,
+  "n_fraud_test": 1250,
+  "best_iteration": 159,
+  "scale_pos_weight": 70.46088019559902,
+  "latency": {
+    "n": 400,
+    "p50_ms": 256.4786580001055,
+    "p95_ms": 488.0888449998337,
+    "p99_ms": 778.1324451301043,
+    "mean_ms": 288.28862945250876,
+    "max_ms": 1062.070187000245
+  }
+}

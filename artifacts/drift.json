@@ -1,0 +1,38 @@
+{
+  "summary": "Largest PSI is 0.128 on model_score (moderate shift). 1 of 6 series exceed the 0.10 watch line.",
+  "score_psi": 0.1280145922097746,
+  "rows": [
+    {
+      "feature": "model_score",
+      "psi": 0.1280145922097746,
+      "status": "moderate shift"
+    },
+    {
+      "feature": "amount_to_cust_avg_30d",
+      "psi": 0.0009258642019125737,
+      "status": "stable"
+    },
+    {
+      "feature": "amount",
+      "psi": 0.00039108242871973127,
+      "status": "stable"
+    },
+    {
+      "feature": "cust_tx_count_24h",
+      "psi": 0.000224685410465361,
+      "status": "stable"
+    },
+    {
+      "feature": "hour",
+      "psi": 6.342199197247043e-05,
+      "status": "stable"
+    },
+    {
+      "feature": "term_fraud_rate_delayed",
+      "psi": 0.0,
+      "status": "stable"
+    }
+  ],
+  "reference_period": "train days 0-59",
+  "current_period": "test days 75+"
+}
